@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SalvaStep | Il Tuo Futuro Inizia Oggi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+    <script src="https://fontawesome.com" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="overlay"></div>
+    
+    <div class="main-wrapper">
+        <header>
+            <h1 class="main-title">SALVA<span>STEP</span></h1>
+            <p class="subtitle">Trasforma ogni piccola moneta in un grande progetto</p>
+        </header>
+
+        <section class="glass-card">
+            <div class="card-header">
+                <h2>Pianifica il tuo Risparmio</h2>
+            </div>
+            
+            <div class="input-container">
+                <div class="field">
+                    <label>Cosa desideri realizzare?</label>
+                    <input type="text" id="goal-name" placeholder="Es: Viaggio in Giappone">
+                </div>
+
+                <div class="field">
+                    <label>Budget necessario (€)</label>
+                    <input type="number" id="goal-price" placeholder="Es: 2500">
+                </div>
+
+                <div class="field">
+                    <label>Quanto puoi salvare al giorno? <span id="range-val">10</span>€</label>
+                    <input type="range" id="daily-range" min="1" max="100" value="10">
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="result-section">
+                <div id="result-display">
+                    <p>Inserisci i dati per vedere il tuo piano</p>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-fill" id="progress"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
